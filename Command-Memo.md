@@ -18,6 +18,3 @@
 ```bash
 > rails db:migrate
 ```
-
-# Word Memo
-- マイグレーション（後で調べる）
