@@ -6,3 +6,4 @@
   → 超お手軽な画像アップローダー（ライブラリ）
 - `bundle` って？
 - `rails generate uploader Picture` ってなんで `uploader Picture` ？？
+- そもそも、新規プロジェクトを作る際の命名規則って何
