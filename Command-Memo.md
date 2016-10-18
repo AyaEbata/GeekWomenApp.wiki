@@ -1,4 +1,3 @@
-# Command Memo
 - Railsのアプリを新規作成
 ```bash
 $ rails new GeekWomenApp
