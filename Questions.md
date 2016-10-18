@@ -2,4 +2,5 @@
 - マイグレーション( `rails db:migrate` )って？
 - `<%= yield %>` を `<div class="container"></div>` でくくるのはお作法？それともレイアウトで使いたいから？ （ `article` はどうなんよ）
 - Gemfileってなに？そこにjquery入ってるけどhtmlの方で入れたのと違う？
-- carrierwaveって？
+- carrierwaveって？  
+  → 超お手軽な画像アップローダー
