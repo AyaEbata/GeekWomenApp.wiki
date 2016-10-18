@@ -4,3 +4,5 @@
 - Gemfileってなに？そこにjquery入ってるけどhtmlの方で入れたのと違う？
 - carrierwaveって？  
   → 超お手軽な画像アップローダー（ライブラリ）
+- `bundle` って？
+- `rails generate uploader Picture` ってなんで `uploader Picture` ？？
