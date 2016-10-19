@@ -1,7 +1,5 @@
 [RailsGirlsのHP](http://railsgirls.jp/)を見て疑問に思ったことをつらつら書いていきます。
 
-<br />
-
 ## 0. 目次
 [1. インストール](https://github.com/AyaEbata/GeekWomenApp/wiki/Questions#1%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)  
 [2. アプリの新規作成](https://github.com/AyaEbata/GeekWomenApp/wiki/Questions#2-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E6%96%B0%E8%A6%8F%E4%BD%9C%E6%88%90)  
