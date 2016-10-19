@@ -9,12 +9,12 @@ Rubyのインストールにはソースのコンパイルが必要だから。
 ### ◆ rbenvって？
 複数のバージョンのRubyをインストールして切り替えるツール。
 
-### ◆ `echo 'eval "$(rbenv init -)"' >> ~/.bash_profile`って？
+### ◆ `$ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile`って？
 ターミナルを開くたびにrbenvを自動的に初期化させる。
 
 ### ◆ なんでターミナル開くたびにrbenvを自動的に初期化させなきゃいけないの？？？？？？
 
-### ◆ `gem install rails --no-document`ってなんですんの？
+### ◆ `$ gem install rails --no-document`ってなんですんの？
 RailsをGemのパッケージとしてインストールするために。
 
 ### ◆ Gemって？
@@ -81,10 +81,10 @@ Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな�
 ### ◆ CarrierWaveって？
 超お手軽な画像アップローダーのライブラリ
 
-### ◆ `bundle`って？
+### ◆ `$ bundle`って？
 Gemパッケージの管理とインストールのためのツール。（Bandler）
 
-### ◆ `rails generate uploader Picture`ってなんで`uploader Picture`？？`mount_uploader :picture, PictureUploader`ってなんで`PictureUploader`？？
+### ◆ `$ rails generate uploader Picture`ってなんで`uploader Picture`？？`mount_uploader :picture, PictureUploader`ってなんで`PictureUploader`？？
 ```
 rails generate uploader アップローダー名
 mount_uploader :picture, アプローダー名 + Uploder
