@@ -11,7 +11,7 @@ RailsをGemのパッケージとしてインストールするために。
 RubyGemsというRubyのパッケージマネージャのこと。  
 https://ja.wikipedia.org/wiki/RubyGems
 
-### ◆ rvenvって？
+### ◆ rbenvって？
 Rubyの環境を切り替えるツール。
 
 ## 2. アプリの作成
