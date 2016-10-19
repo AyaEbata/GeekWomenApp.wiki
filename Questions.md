@@ -94,6 +94,9 @@ Gemパッケージの管理とインストールのためのツール。（Bandl
 ### ◆ どっから`$ rails generate uploader Picture`なコマンド出てきたんだよ、おいっ←
 [本家のサイト](https://github.com/carrierwaveuploader/carrierwave#getting-started)を参照。
 
+### ◆ `mount_uploader :picture, PictureUploader`もどっから出てきたんだよっ！ΣΣΣ
+[本家のサイト](https://github.com/carrierwaveuploader/carrierwave#activerecord)を参照。
+
 ### ◆ `$ rails generate uploader Picture`ってなんで`uploader Picture`？？`mount_uploader :picture, PictureUploader`ってなんで`PictureUploader`？？
 ```
 rails generate uploader アップローダー名
