@@ -104,3 +104,6 @@ mount_uploader :picture, アプローダー名 + Uploder
 ```
 `mount_uploader`にてモデルとアップローダーを紐付ける。  
 ※ アップローダー名は任意
+
+### ◆ なんで`text_field`から`file_field`に置き換えるのよっ！？
+// Answer
