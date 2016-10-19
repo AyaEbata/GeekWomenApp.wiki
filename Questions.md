@@ -11,18 +11,20 @@
 http://railsguides.jp/active_record_migrations.html  
 コードで書いたDB内容の変更差分(`alter table`とか)を反映するためにマイグレート`rails db:migrate`を行う。
 
-## 4. 何で`<%= yield %>`を`<div class="container"></div>`で囲まなあかんの？
+## 4. `<%= yield %>`って？
+
+## 5. 何で`<%= yield %>`を`<div class="container"></div>`で囲まなあかんの？
 Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな。
 
-## 5. Gemって？
+## 6. Gemって？
 Rubyのパッケージマネージャ
 
-## 6. Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
+## 7. Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
 
-## 7. CarrierWaveって？
+## 8. CarrierWaveって？
 超お手軽な画像アップローダーのライブラリ
 
-## 8. `rails generate uploader Picture`ってなんで`uploader Picture`？？`mount_uploader :picture, PictureUploader`ってなんで`PictureUploader`？？
+## 9. `rails generate uploader Picture`ってなんで`uploader Picture`？？`mount_uploader :picture, PictureUploader`ってなんで`PictureUploader`？？
 ```
 rails generate uploader アップローダー名
 mount_uploader :picture, アプローダー名 + Uploder
