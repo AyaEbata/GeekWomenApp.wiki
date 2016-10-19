@@ -81,7 +81,8 @@ Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな�
 // Answer
 
 ### ◆ CarrierWaveって？
-超お手軽な画像アップローダーのライブラリ
+超お手軽な画像アップローダーのライブラリ。  
+https://github.com/carrierwaveuploader/carrierwave
 
 ### ◆ CarrierWaveってなんで`gem 'sqlite3'`の直後に指定するの？
 // Answer
