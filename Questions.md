@@ -4,15 +4,15 @@
 ### ◆ なんのために`Command line tools`をインストールしなきゃだめなのさ！？
 Rubyのインストールにはソースのコンパイルが必要だから。
 
+### ◆ rbenvって？
+複数のバージョンのRubyをインストールして切り替えるツール。
+
 ### ◆ `gem install rails --no-document`ってなんですんの？
 RailsをGemのパッケージとしてインストールするために。
 
 ### ◆ Gemって？
 RubyGemsというRubyのパッケージマネージャのこと。  
 https://ja.wikipedia.org/wiki/RubyGems
-
-### ◆ rbenvって？
-Rubyの環境を切り替えるツール。
 
 ## 2. アプリの作成
 ### ◆ 新規プロジェクトを作る際の命名規則って何かあるの？
