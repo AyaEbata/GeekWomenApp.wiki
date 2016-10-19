@@ -5,7 +5,7 @@
 Rubyのインストールにはソースのコンパイルが必要だから。
 
 ### ◆ `gem install rails --no-document`ってなんですんの？
-RailsはGemのパッケージとしてインストールするから。
+RailsをGemのパッケージとしてインストールするために。
 
 ### ◆ Gemって？
 RubyGemsというRubyのパッケージマネージャのこと。  
