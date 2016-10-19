@@ -41,8 +41,15 @@ $ rails server   # サーバを起動
 <br />
 
 ## 3. scaffold
+### ◆ scaffold
+```
+$ rails generate scaffold idea name:string description:text picture:string
+```
+のコマンドを叩くと、モデル、コントローラ、ビュー、マイグレーションスクリプトを自動で作れる。  
+これにより`name`、`description`、`picture`のカラムがマイグレーションスクリプトに自動的に追加される。
+その後、`$ rails db:migrate`を叩くとdbにマイグレーションスクリプトを反映できる。
+
 ### ◆ マイグレーション`rails db:migrate`って？
-コードで書いたDB内容の変更差分(`alter table`とか)を反映するためにマイグレート`rails db:migrate`を行う。  
 http://railsguides.jp/active_record_migrations.html
 
 <br />
