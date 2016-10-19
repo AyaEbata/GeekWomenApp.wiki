@@ -1,5 +1,3 @@
 - [[Command]]
 - [[Memo]]
-- Questions
-    - [[1. Install]]
-    - [[2. Create app]]
+- [[Questions]]
