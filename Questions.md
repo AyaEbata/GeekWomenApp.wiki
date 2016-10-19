@@ -89,6 +89,10 @@ https://github.com/carrierwaveuploader/carrierwave
 
 ### ◆ `$ bundle`って？
 Gemパッケージの管理とインストールのためのツール。（Bandler）
+`$ bundle`を叩くと必要なパッケージをインストールしてくれる。
+
+### ◆ どっから`$ rails generate uploader Picture`なコマンド出てきたんだよ、おいっ←
+[本家のサイト](https://github.com/carrierwaveuploader/carrierwave#getting-started)を参照。
 
 ### ◆ `$ rails generate uploader Picture`ってなんで`uploader Picture`？？`mount_uploader :picture, PictureUploader`ってなんで`PictureUploader`？？
 ```
