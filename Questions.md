@@ -55,6 +55,18 @@ http://railsguides.jp/active_record_migrations.html
 <br />
 
 ## 4. デザイン
+### ◆ htmlのcssを指定するとき、`/`いらんの…？？？？？？？？
+```html
+<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.0.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.0.3/css/bootstrap-theme.min.css">
+```
+　↓
+```html
+<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.0.3/css/bootstrap.min.css" />
+<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.0.3/css/bootstrap-theme.min.css" />
+```
+ゆるふわでおっけい？thymeleafみたいに絶対いるわけではない？？？
+
 ### ◆ `<%= yield %>`って？
 
 ### ◆ 何で`<%= yield %>`を`<div class="container"></div>`で囲まなあかんの？
