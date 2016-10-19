@@ -38,16 +38,22 @@ $ rails server   # サーバを起動
 作成したアプリケーションの簡単な説明用で、他の人にアプリケーションについてやセットアップの仕方を伝えたりするのに使用。  
 マストではなく、ちゃんと書いていたら親切くらいの温度感。
 
+<br />
+
 ## 3. scaffold
 ### ◆ マイグレーション`rails db:migrate`って？
 コードで書いたDB内容の変更差分(`alter table`とか)を反映するためにマイグレート`rails db:migrate`を行う。  
 http://railsguides.jp/active_record_migrations.html
+
+<br />
 
 ## 4. デザイン
 ### ◆ `<%= yield %>`って？
 
 ### ◆ 何で`<%= yield %>`を`<div class="container"></div>`で囲まなあかんの？
 Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな。
+
+<br />
 
 ## 5.　写真アップロード機能の追加
 ### ◆ Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
