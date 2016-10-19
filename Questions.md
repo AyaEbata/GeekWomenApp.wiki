@@ -59,7 +59,7 @@ Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな�
 ### ◆ Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
 
 ### ◆ `bundle`って？
-Gemパッケージの管理とインストールのためのツール。
+Gemパッケージの管理とインストールのためのツール。（Bandler）
 
 ### ◆ CarrierWaveって？
 超お手軽な画像アップローダーのライブラリ
