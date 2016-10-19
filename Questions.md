@@ -13,6 +13,7 @@ Rubyのインストールにはソースのコンパイルが必要だから。
 ターミナルを開くたびにrbenvを自動的に初期化させる。
 
 ### ◆ なんでターミナル開くたびにrbenvを自動的に初期化させなきゃいけないの？？？？？？
+// Answer
 
 ### ◆ `$ gem install rails --no-document`ってなんですんの？
 RailsをGemのパッケージとしてインストールするために。
@@ -77,11 +78,13 @@ Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな�
 
 ## 5.　写真アップロード機能の追加
 ### ◆ Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
+// Answer
 
 ### ◆ CarrierWaveって？
 超お手軽な画像アップローダーのライブラリ
 
 ### ◆ CarrierWaveってなんで`gem 'sqlite3'`の直後に指定するの？
+// Answer
 
 ### ◆ `$ bundle`って？
 Gemパッケージの管理とインストールのためのツール。（Bandler）
