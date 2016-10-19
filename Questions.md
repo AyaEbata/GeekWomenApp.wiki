@@ -14,7 +14,8 @@ http://railsguides.jp/active_record_migrations.html
 ## 4. 何で`<%= yield %>`を`<div class="container"></div>`で囲まなあかんの？
 Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな。
 
-## 5. Gemfileって？
+## 5. Gemって？
+Rubyのパッケージマネージャ
 
 ## 6. Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
 
