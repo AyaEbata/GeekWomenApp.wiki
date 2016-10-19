@@ -68,7 +68,7 @@ http://railsguides.jp/active_record_migrations.html
 ゆるふわでおっけい？thymeleafみたいに絶対いるわけではない？？？
 
 ### ◆ `<%= yield %>`って？
-`application.html.erb`っていうデフォルトレイアウトテンプレートにある`<%= yield %>`にページごとのコンテンツが埋め込まれる。
+`application.html.erb`っていうデフォルトレイアウトテンプレートのファイルにある`<%= yield %>`にページごとのコンテンツが埋め込まれる。
 
 ### ◆ 何で`<%= yield %>`を`<div class="container"></div>`で囲まなあかんの？
 Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな。
