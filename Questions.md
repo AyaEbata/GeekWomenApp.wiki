@@ -14,7 +14,7 @@ http://railsguides.jp/active_record_migrations.html
 変更差分をプログラムで自由自在に行き来する仕組みです
 この変更を実行することを「マイグレートする」とか呼んでます
 ---
-<div class="container"></div>の件は、.container のスタイルを効かせたいってので合ってます。
+`<div class="container"></div>`の件は、.container のスタイルを効かせたいってので合ってます。
 ---
 rails new アプリケーション名
 アプリケーション名はお好きな文字列で大丈夫です。
