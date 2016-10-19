@@ -9,7 +9,7 @@ Rubyのインストールにはソースのコンパイルが必要だから。
 ### ◆ rbenvって？
 複数のバージョンのRubyをインストールして切り替えるツール。
 
-### ◆ 'echo 'eval "$(rbenv init -)"' >> ~/.bash_profile'って？
+### ◆ `echo 'eval "$(rbenv init -)"' >> ~/.bash_profile`って？
 ターミナルを開くたびにrbenvを自動的に初期化させる。
 
 ### ◆ なんでターミナル開くたびにrbenvを自動的に初期化させなきゃいけないの？？？？？？
