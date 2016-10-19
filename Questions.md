@@ -8,8 +8,8 @@
 マストではなく、ちゃんと書いていたら親切くらいの温度感。
 
 ## 3. マイグレーション`rails db:migrate`って？
-http://railsguides.jp/active_record_migrations.html  
-コードで書いたDB内容の変更差分(`alter table`とか)を反映するためにマイグレート`rails db:migrate`を行う。
+コードで書いたDB内容の変更差分(`alter table`とか)を反映するためにマイグレート`rails db:migrate`を行う。  
+http://railsguides.jp/active_record_migrations.html
 
 ## 4. `<%= yield %>`って？
 
@@ -17,7 +17,8 @@ http://railsguides.jp/active_record_migrations.html
 Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな。
 
 ## 6. Gemって？
-Rubyのパッケージマネージャ
+RubyGemsというRubyのパッケージマネージャのこと。  
+https://ja.wikipedia.org/wiki/RubyGems
 
 ## 7. Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
 
