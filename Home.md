@@ -1,2 +1,3 @@
-- [[Command Memo]]
+- [[Command]]
+- [[Memo]]
 - [[Questions]]
