@@ -27,8 +27,8 @@ https://ja.wikipedia.org/wiki/RubyGems
 ### ◆ アプリケーションの新規作成からのサーバを起動
 ```
 $ rails new app  # 新規アプリケーションの作成（appはアプリケーション名）
-$ cd app  # 出来たディレクトリの中に入って、
-$ rails server  # サーバを起動
+$ cd app         # 出来たディレクトリの中に入って、
+$ rails server   # サーバを起動
 ```
 
 ### ◆ 新規プロジェクトを作る際の命名規則って何かあるの？
