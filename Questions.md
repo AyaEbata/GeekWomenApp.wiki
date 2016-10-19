@@ -1,5 +1,7 @@
 [RailsGirlsのHP](http://railsgirls.jp/)を見て疑問に思ったことをつらつら書いていきます。
 
+<br />
+
 ## 1. インストール
 ### ◆ なんのために`Command line tools`をインストールしなきゃだめなのさ！？
 Rubyのインストールにはソースのコンパイルが必要だから。
@@ -18,6 +20,8 @@ RailsをGemのパッケージとしてインストールするために。
 ### ◆ Gemって？
 RubyGemsというRubyのパッケージマネージャのこと。  
 https://ja.wikipedia.org/wiki/RubyGems
+
+<br />
 
 ## 2. アプリの作成
 ### ◆ 新規プロジェクトを作る際の命名規則って何かあるの？
