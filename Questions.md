@@ -113,4 +113,5 @@ mount_uploader :picture, アプローダー名 + Uploder
 ※ アップローダー名は任意
 
 ### ◆ なんで`text_field`から`file_field`に置き換えるのよっ！？
-// Answer
+`<input type="text" />`を作成するときは`text_field`メソッドを使用する。  
+`<input type="file" />`を作成するときは`file_field`メソッドを使用する。
