@@ -10,6 +10,8 @@
 <br />
 
 ## 1.インストール
+http://takatoshiono.hatenablog.com/entry/2015/01/09/012040
+
 ### ◆ なんのためにCommand line toolsをインストールしなきゃだめなのさ！？
 Rubyのインストールにはソースのコンパイルが必要だから。
 
