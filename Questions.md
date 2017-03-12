@@ -24,7 +24,9 @@ Rubyのインストールにはソースのコンパイルが必要だから。
 
 ### ◆ なんでターミナル開くたびにrbenvを自動的に初期化させなきゃいけないの？？？？？？
 rbenvの中にはたくさんPATHについて書いてあるから（結構たくさんモリモリと）、それを通してあげるために`.bash_profile`に書いてあげる。  
-Javaで言う、`JAVA_HOME`みたいなもの。
+Javaで言う、`JAVA_HOME`みたいなもの。  
+参考: [How rbenv hooks into your shell](https://github.com/rbenv/rbenv#how-rbenv-hooks-into-your-shell)
+
 
 ### ◆ `$ gem install rails --no-document`ってなんですんの？
 RailsをGemのパッケージとしてインストールするために。
