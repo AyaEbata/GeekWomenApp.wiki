@@ -121,6 +121,8 @@ mount_uploader :picture, アプローダー名 + Uploder
 `<input type="text" />`を作成するときは`text_field`メソッドを使用する。  
 `<input type="file" />`を作成するときは`file_field`メソッドを使用する。
 
+<br />
+
 ## 6. その他のこと
 ### ◆ scaffoldのタイミングでターミナルの動きが止まる
 - Spring（Javaのフレームワークの方じゃないよ！Gemfileにあるやつだよ！）が悪さをしていて、なぜか起動しっぱなしになってしまうので（何か相性悪いのかしら）、うまく動かない。  
