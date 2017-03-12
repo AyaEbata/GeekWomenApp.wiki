@@ -91,9 +91,6 @@ Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな�
 <br />
 
 ## 5.　写真アップロード機能の追加
-### ◆ Gemfileにjquery入ってるけどhtmlの方でcdnで指定したのと違う？
-// Answer
-
 ### ◆ CarrierWaveって？
 超お手軽な画像アップローダーのライブラリ。  
 https://github.com/carrierwaveuploader/carrierwave
