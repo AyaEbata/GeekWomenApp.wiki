@@ -96,6 +96,7 @@ Bootstrapの`.container`のスタイルを効かせたいだけ。任意だな�
 https://github.com/carrierwaveuploader/carrierwave
 
 ### ◆ CarrierWaveってなんで`gem 'sqlite3'`の直後に指定するの？
+（本家のGithub見た感じだと、`gem 'carrierwave'`を追加しろってことしか感じとれなかったけど、何か他に理由でもあるのかなあ。。。）  
 // Answer
 
 ### ◆ `$ bundle`って？
