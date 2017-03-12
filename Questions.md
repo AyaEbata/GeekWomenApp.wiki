@@ -76,7 +76,8 @@ http://railsguides.jp/active_record_migrations.html
 <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.0.3/css/bootstrap.min.css" />
 <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.0.3/css/bootstrap-theme.min.css" />
 ```
-ゆるふわでおっけい？thymeleafみたいに絶対いるわけではない？？？
+ゆるふわでおっけい？thymeleafみたいに絶対いるわけではない？？？  
+（htmlの閉じタグ忘れても怒られなかったから、html側はゆるふわでおっけいってことなのかな、、、）
 
 ### ◆ `<%= yield %>`って？
 `application.html.erb`っていうデフォルトレイアウトテンプレートのファイルにある`<%= yield %>`にページごとのコンテンツが埋め込まれる。
