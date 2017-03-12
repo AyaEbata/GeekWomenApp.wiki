@@ -6,6 +6,7 @@
 [3. scaffold](https://github.com/AyaEbata/GeekWomenApp/wiki/Questions#3-scaffold)  
 [4. デザイン](https://github.com/AyaEbata/GeekWomenApp/wiki/Questions#4-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3)  
 [5. 写真アップロード機能の追加](https://github.com/AyaEbata/GeekWomenApp/wiki/Questions#5%E5%86%99%E7%9C%9F%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89%E6%A9%9F%E8%83%BD%E3%81%AE%E8%BF%BD%E5%8A%A0)
+[6. その他のこと] ()
 
 <br />
 
@@ -119,3 +120,10 @@ mount_uploader :picture, アプローダー名 + Uploder
 ### ◆ なんで`text_field`から`file_field`に置き換えるのよっ！？
 `<input type="text" />`を作成するときは`text_field`メソッドを使用する。  
 `<input type="file" />`を作成するときは`file_field`メソッドを使用する。
+
+## 6. その他のこと
+### scaffoldのタイミングでターミナルの動きが止まる
+- Spring（Javaのフレームワークの方じゃないよ！Gemfileにあるやつだよ！）が悪さをしていて、なぜか起動しっぱなしになってしまうので（何か相性悪いのかしら）、うまく動かない。  
+  -> だから殺してあげれば動くようになる。  
+- RailsのSpringとは  
+  バックグラウンドでライブラリをロードしてくれて、待ち時間を短くしてくれるアプリケーションプリローダー。
