@@ -22,3 +22,8 @@ $ rails db:migrate
 ```bash
 $ rails generate controller pages(コントローラ名) info(アクション名)
 ```
+
+- Gemfileの中身をローカルに落とす
+```bash
+$ bundle install
+```
